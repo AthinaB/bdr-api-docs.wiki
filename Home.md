@@ -6,7 +6,7 @@ All URIs are relative to *https://service.blooddonorregistry.gr*
 
 Class | Method | HTTP request | Description
 ------------ | ------------- | ------------- | -------------
-*BloodDonorRegistryForDonorsApplication.DefaultApi* | [**getLocale**](API-Operations.md#getLocale) | **GET** /locale/{lang}.json | Get i18n json
+*BloodDonorRegistryForDonorsApplication.DefaultApi* | [**getLocale**](https://github.com/AthinaB/bdr-api-docs/wiki/API-Operations#getLocale) | **GET** /locale/{lang}.json | Get i18n json
 *BloodDonorRegistryForDonorsApplication.DefaultApi* | [**getUserData**](docs/DefaultApi.md#getUserData) | **GET** /blood-donor-registry-web-public/rest/authentication/logged-on | Retrieve user data
 
 
