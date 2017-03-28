@@ -45,7 +45,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**User**](User.md)
+[**User**](https://github.com/AthinaB/bdr-api-docs/wiki/User)
 
 ### Authorization
 
