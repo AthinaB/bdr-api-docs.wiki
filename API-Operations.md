@@ -49,7 +49,7 @@ This endpoint does not need any parameter.
 
 ### Authorization
 
-[token](../README.md#token)
+[token](https://github.com/AthinaB/bdr-api-docs/wiki#token)
 
 ### HTTP request headers
 
